@@ -1,0 +1,8 @@
+services:
+  app:
+    image: faldez/tanoshi:0.30.0
+    ports:
+      - "80"
+    volumes:
+      - ./app-data:/tanoshi
+    restart: unless-stopped
