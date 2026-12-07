@@ -10,3 +10,6 @@ Offline-prepared dual-architecture materials for `linux/amd64` and `linux/arm64`
 - ARM64 screenshot: `precheck-screenshots/extra100/tanoshi/arm64/runtime-tunnel.png`
 - The ARM evidence uses an SSH local forward to the NAS container because direct Windows access to this port is rewritten to HTTP 404 by the NAS network layer; the service itself returns HTTP 200 locally.
 - Submission status: offline_only_not_submitted
+- Feedback: please open a GitHub Issue with the app version, architecture, logs, and reproduction steps.
+- App IDs: `tanoshi-extra-tnas`, `tanoshi-extra-tnas-arm64`
+- Package version: `1.0.0`
